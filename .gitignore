@@ -16,3 +16,13 @@ yarn-error.log
 /.fleet
 /.idea
 /.vscode
+
+# Repo standards: secrets and IDE artifacts (CLAUDE.md)
+.env.*
+!.env.example
+*.pem
+id_rsa*
+id_ed25519*
+.idea/
+.vscode/
+
