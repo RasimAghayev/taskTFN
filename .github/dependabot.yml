@@ -1,4 +1,4 @@
-version: 2
+﻿version: 2
 
 updates:
   - package-ecosystem: "composer"
@@ -7,6 +7,7 @@ updates:
       interval: "weekly"
       day: "mon"
       time: "06:00"
+    target-branch: "preview"
     open-pull-requests-limit: 10
     commit-message:
       prefix: "build(deps)"
@@ -21,6 +22,7 @@ updates:
       interval: "weekly"
       day: "mon"
       time: "06:00"
+    target-branch: "preview"
     open-pull-requests-limit: 10
     commit-message:
       prefix: "build(deps)"
@@ -35,6 +37,7 @@ updates:
       interval: "weekly"
       day: "mon"
       time: "06:00"
+    target-branch: "preview"
     open-pull-requests-limit: 5
     commit-message:
       prefix: "ci(deps)"
@@ -45,6 +48,7 @@ updates:
       interval: "weekly"
       day: "mon"
       time: "06:00"
+    target-branch: "preview"
     open-pull-requests-limit: 5
     commit-message:
       prefix: "ci(deps)"
