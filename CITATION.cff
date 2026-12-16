@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "taskTFN"
-abstract: " "
+abstract: "A Laravel 9 REST API for managing a product catalogue: hierarchical categories and products, exposed as a versioned JSON API."
 type: software
 authors:
   - family-names: "Aghayev"
